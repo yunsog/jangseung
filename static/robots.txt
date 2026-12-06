@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /static/
+Disallow: /internal/
+Disallow: /list
+Disallow: /tree
+Disallow: /object
+Disallow: /objchain
+Disallow: /ca
+Disallow: /keyinfo
+Disallow: /aspainfo
+Disallow: /providerof
+Disallow: /*?
+Crawl-delay: 10
